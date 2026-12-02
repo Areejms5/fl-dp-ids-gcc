@@ -1,0 +1,6 @@
+# Versions used for E1-E5 and tuning (Windows laptop, Python 3.12.6)
+torch==2.14.1
+opacus==1.6.0
+scikit-learn==1.9.1
+pandas==3.0.6
+numpy==2.5.3
